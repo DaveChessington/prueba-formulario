@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regístrate!</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="https://www.universidaddeleon.edu.mx/icono.ico" alt="Ícono de la Universidad de León" type="image/jpg">
+
+</head>
+
+<body>
+    <main>
+        <h1>Regístrate!</h1>
+        <div class="logo-container">
+            <a  href="https://www.universidaddeleon.edu.mx/"><img src="https://calificaciones.siaudl.com/template/assets/images/logo/UDL_LogotipoColor.png" ></a>
+        </div>
+        <p>Te invitamos a ser parte del Congreso de Ingenierías más Importante del Año. Este es el evento donde
+            convergen las mentes más brillantes, las tecnologías más disruptivas y las oportunidades de networking que
+            definirán el futuro de nuestra industria.</p>
+        <h2>Datos:</h2>
+        <form id="registro" onsubmit="return validate()">
+
+            <label>Nombre:
+            <input id="nombre" type="text" name="nombre" placeholder="Nombre" required></label><br>
+
+            <label>Edad:
+            <input id="edad" type="number" name="edad" placeholder="Edad" required></label><br>
+            <p id="error-edad" style="color: red;"></p>
+
+            <label>Correo:
+            <input id="email" type="email" name="email" placeholder="user@email.com" required></label><br>
+            <p id="error-correo" style="color: red;"></p>
+
+            <label>Teléfono
+            <input id="telefono" type="text" name="telefono" placeholder="4771234567" required></label><br>
+            <p id="error-telefono" style="color: red;"></p>
+
+            <label>Fecha:
+            <input id="fecha" type="date" name="fecha" required></label><br>
+
+            <label>País:</label>
+            <select id="pais" name="pais">
+                <option value="" selected disabled>Seleccione un País</option>
+                <option value="Francia">Francia</option>
+                <option value="España">España</option>
+                <option Value="USA">Estados Unidos</option>
+                <option value="Italia">Italia</option>
+                <option value="Turquia">Turquía</option>
+                <option value="Mexico">México</option>
+                <option value="UK">Reino Unido</option>
+                <option value="Alemania">Alemania</option>
+                <option value="Grecia">Grecia</option>
+                <option value="Austria">Austria</option>
+            </select><br>
+            <p id="error-pais" style="color: red;"></p>
+
+            <label>Sexo:</label>
+            <div>
+                <label for="rad_op1"></label><input type="radio" name="radio-group" id="rad_op1" value="masculino">
+                Masculino</label><br>
+
+                <label for="rad_op2"></label><input type="radio" name="radio-group" id="rad_op2" value="femenino">
+                Femenino</label><br>
+
+                <label for="rad_op3"></label><input type="radio" name="radio-group" id="rad_op3" value="otro">
+                Otro</label><br>
+            </div>
+            <p id="error-radio" style="color: red;"></p>
+
+            <label>Talleres y pláticas a las que asistirá:</label>
+            <div>
+                <label for="chk_op1"></label><input type="checkbox" name="checkbox-group" id="chk_op1" value="platica1">
+                Plática: IA Industrial Cibersegura</label><br>
+
+                <label for="chk_op2"></label><input type="checkbox" name="checkbox-group" id="chk_op2" value="platica2">
+                Plática: Inteligencia Artificial con ADN Industria</label><br>
+
+                <label for="chk_op3"></label><input type="checkbox" name="checkbox-group" id="chk_op3" value="platica3">
+                Plática: Robots Colaborativos</label><br>
+
+                <label for="chk_op4"></label><input type="checkbox" name="checkbox-group" id="chk_op4" value="taller1">
+                Taller: Simulación con SolidWorks</label><br>
+
+                <label for="chk_op5"></label><input type="checkbox" name="checkbox-group" id="chk_op5" value="taller2">
+                Taller: Ciencia de Datos</label><br>
+
+                <label for="chk_op6"></label><input type="checkbox" name="checkbox-group" id="chk_op6" value="taller3">
+                Taller: Neuronas Artificiales</label><br>
+            </div>
+            <p id="error-checkbox" style="color: red;"></p>
+
+            <label>Identificación:</label>
+            <input type="file" id="archivo" name="archivo" required><br>
+            <p id="error-id" style="color: red;"></p>
+
+            <label>Comentarios:</label><br>
+            <textarea rows="4" name="comentarios"></textarea><br>
+
+            <input type="submit">
+        </form>
+
+    </main>
+</body>
+
+</html>
